@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "note": "User-customizable pixel scale profile. Edit character_height_px / tile_grid_px or regenerate with scripts/calc_scale_spec.py.",
+  "custom_scale_profile": {
+    "character_width_px": 26,
+    "character_height_px": 48,
+    "reference_character_sprite": null,
+    "real_world_character_meters": 1.68,
+    "pixels_per_meter": 28.57,
+    "tile_grid_px": 16,
+    "outline_thickness_px": 1,
+    "seam_thickness_px": 1,
+    "target_char_to_1f_ratio": 0.533,
+    "actual_char_to_1f_ratio": 0.500,
+    "ratio_tolerance": 0.06,
+    "min_door_to_char_ratio": 1.06,
+    "qa_chroma_key_hex": "#28ff00"
+  },
+  "recommended_dimensions_px": {
+    "canvas_width": 240,
+    "canvas_height": 288,
+    "ground_y": 280,
+    "stories": 3,
+    "story_1f_height": 96,
+    "story_2f_height": 80,
+    "story_upper_height": 80,
+    "rooftop_crown_height": 16,
+    "door_1f_leaf_min_height": 51,
+    "door_1f_recommended_size": [34, 60],
+    "window_1f_height": 54,
+    "awning_1f_height": 22,
+    "balcony_railing_height": 28,
+    "railing_picket_pitch": 4,
+    "ac_unit_commercial_size": [38, 26],
+    "ac_unit_compact_size": [32, 22],
+    "vending_machine_size": [26, 50]
+  }
+}

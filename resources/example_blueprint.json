@@ -1,0 +1,666 @@
+{
+  "schema_version": "2.0-native",
+  "project": "Tokyo Urban Pixel-Art Modular Building Pipeline (Native 1:1 Scale)",
+  "building_id": "bldg_02_akari_ramen",
+  "building_name": "Akari Ramen & Izakaya - 2.5F Showa Corner Eatery & Residence",
+  "canvas": {
+    "width": 504,
+    "height": 584,
+    "ground_y": 568,
+    "logical_pixel_scale": 1,
+    "native_scale_reference": "1:1 with aidocs2.png (57x104 char) and aidocs3.png / 1.425 (~62 px/m)",
+    "pixels_per_meter": 62.0,
+    "export_scales": [
+      1,
+      2
+    ],
+    "background_mode": "transparent_rgba",
+    "qa_chroma_key_hex": "#28ff00"
+  },
+  "scale_verification": {
+    "reference_character_sprite": "ref_character_native_103px.png",
+    "character_size": [
+      57,
+      104
+    ],
+    "character_test_placement": {
+      "x": 176,
+      "y": 468,
+      "feet_y": 572,
+      "note": "Stands on sidewalk slightly forward of wall base (y=568), matching aidocs3.png"
+    },
+    "floor_heights": {
+      "1F_ramen_izakaya": {
+        "y_top": 374,
+        "y_bottom": 568,
+        "height": 194
+      },
+      "2F_showa_residence": {
+        "y_top": 202,
+        "y_bottom": 374,
+        "height": 172
+      },
+      "3F_rooftop_crown": {
+        "y_top": 22,
+        "y_bottom": 202,
+        "height": 180
+      }
+    },
+    "char_to_1F_ratio": 0.536,
+    "aidocs3_reference_ratio": 0.533,
+    "walkable_1F_door_leaf_height": 124
+  },
+  "palette_ref": "../references/palette_46.json",
+  "layers": [
+    {
+      "z": 0,
+      "name": "bg_structure",
+      "description": "Recessed right kitchen service wall backing exhaust duct"
+    },
+    {
+      "z": 1,
+      "name": "walls",
+      "description": "1F cedar koushi timber facade, 2F Showa dark mortar/timber wall, 3F asymmetric corrugated rooftop shed"
+    },
+    {
+      "z": 2,
+      "name": "windows_doors",
+      "description": "1F glowing ramen-bar cutaway, 1F wooden sliding koushi doors, 2F glowing shoji lattice window, 2F veranda terrace doors"
+    },
+    {
+      "z": 3,
+      "name": "awnings_roofs",
+      "description": "Sloped dark corrugated metal 1F eave, 2F timber/metal window & veranda hoods, 2F parapet coping, 3F shed roof"
+    },
+    {
+      "z": 4,
+      "name": "railings_balconies",
+      "description": "2F recessed veranda timber-and-iron balustrade, 3F rooftop safety guardrail, exterior left steel rooftop ladder"
+    },
+    {
+      "z": 5,
+      "name": "props_wall_roof",
+      "description": "Tobukuro shutter box, split noren curtain, red & cream chochin lanterns, 2F AC unit, gas meter & piping, veranda bonsai/laundry pole, right grease exhaust duct, elevated rooftop water tank, retro RAMEN rooftop signboard"
+    },
+    {
+      "z": 6,
+      "name": "props_foreground",
+      "description": "Sidewalk stacked beer crates + umbrella rack, right corner freestanding glowing andon floor lantern sign"
+    }
+  ],
+  "modular_catalog": [
+    {
+      "id": "wall_1f_alley_service",
+      "category": "walls",
+      "asset_file": "modules/walls/wall_1f_alley_service.png",
+      "width": 58,
+      "height": 194,
+      "anchor": "bottom_left",
+      "layer": "bg_structure",
+      "z": 0,
+      "placement": {
+        "x": 420,
+        "y": 374
+      },
+      "palette_ramps": [
+        "plum_ink_outline",
+        "concrete_slate"
+      ],
+      "description": "Shaded right kitchen service setback wall (#373541 / #453943) with concrete curb, subtle dark mortar seams, utility brackets, and overhead eave cast shadow."
+    },
+    {
+      "id": "wall_1f_koushi_timber",
+      "category": "walls",
+      "asset_file": "modules/walls/wall_1f_koushi_timber.png",
+      "width": 360,
+      "height": 194,
+      "anchor": "bottom_left",
+      "layer": "walls",
+      "z": 1,
+      "placement": {
+        "x": 60,
+        "y": 374
+      },
+      "palette_ramps": [
+        "warm_wood",
+        "plum_ink_outline",
+        "concrete_slate",
+        "warm_interior_glow"
+      ],
+      "description": "1F Showa corner eatery facade: weathered dark cedar vertical koushi timber slats (#3b2c38, #5c3b36, #7d4f4a) on left/center/right piers, hanging wooden open-sign plaque on center pillar (x=260..274 local 200..214), dark plum-charcoal lintel beam, and 24px weathered concrete splash plinth (#44464c / #5f6868) along ground_y=568."
+    },
+    {
+      "id": "wall_2f_showa_mortar",
+      "category": "walls",
+      "asset_file": "modules/walls/wall_2f_showa_mortar.png",
+      "width": 360,
+      "height": 172,
+      "anchor": "bottom_left",
+      "layer": "walls",
+      "z": 1,
+      "placement": {
+        "x": 60,
+        "y": 202
+      },
+      "palette_ramps": [
+        "concrete_slate",
+        "warm_wood",
+        "plum_ink_outline"
+      ],
+      "description": "2F Showa dark slate-mortar residential upper wall (#4a4f52 / #44464c) framed by dark timber corner posts (#5c3b36), horizontal timber belt course, 1px vertical plaster control joints (#3a3c42 + #5f6868), and weathered rain drip banding under 2F eaves."
+    },
+    {
+      "id": "wall_3f_rooftop_shed",
+      "category": "walls",
+      "asset_file": "modules/walls/wall_3f_rooftop_shed.png",
+      "width": 168,
+      "height": 104,
+      "anchor": "bottom_left",
+      "layer": "walls",
+      "z": 1,
+      "placement": {
+        "x": 64,
+        "y": 84
+      },
+      "palette_ramps": [
+        "concrete_slate",
+        "plum_ink_outline",
+        "corrugated_green",
+        "warm_interior_glow"
+      ],
+      "description": "Asymmetric left rooftop corrugated sheet-metal storage penthouse/attic (#3a3c42 / #4a4f52 / #5f6868 crisp 2px vertical tin ribs) with recessed louvered attic access door & dimly lit small upper transoms."
+    },
+    {
+      "id": "window_1f_ramen_cutaway",
+      "category": "windows_doors",
+      "asset_file": "modules/windows_doors/window_1f_ramen_cutaway.png",
+      "width": 176,
+      "height": 116,
+      "anchor": "top_left",
+      "layer": "windows_doors",
+      "z": 2,
+      "placement": {
+        "x": 82,
+        "y": 428
+      },
+      "palette_ramps": [
+        "warm_wood",
+        "warm_interior_glow",
+        "brick_terracotta",
+        "fluorescent_glass",
+        "plum_ink_outline",
+        "concrete_slate"
+      ],
+      "description": "Wide glowing ramen-bar storefront cutaway framed in dark walnut mullions with 2px outer depth reveal: warm amber interior (#e0d09b / #d59f75), polished single-slab timber L-counter, 3 steaming porcelain ramen bowls with red rims & rising 1px steam wisps, back-wall sake/soy bottles, row of hanging wooden oshinagaki menu plaques, warm hanging pendant bulbs, 4 round wooden counter stools, and crisp 1px diagonal cyan glass sheen."
+    },
+    {
+      "id": "door_1f_ramen_sliding",
+      "category": "windows_doors",
+      "asset_file": "modules/windows_doors/door_1f_ramen_sliding.png",
+      "width": 124,
+      "height": 136,
+      "anchor": "bottom_left",
+      "layer": "windows_doors",
+      "z": 2,
+      "placement": {
+        "x": 278,
+        "y": 432
+      },
+      "palette_ramps": [
+        "warm_wood",
+        "warm_interior_glow",
+        "plum_ink_outline",
+        "concrete_slate"
+      ],
+      "description": "Double-track Showa wooden koushi sliding entrance doors (clear walkable height 124px > 104px character!) with warm glowing frosted glass upper panels behind crisp 2px vertical cedar lattice bars, dark lower wood wainscot kick panels, recessed sliding rail track, and iron pull handles."
+    },
+    {
+      "id": "window_2f_shoji_lattice",
+      "category": "windows_doors",
+      "asset_file": "modules/windows_doors/window_2f_shoji_lattice.png",
+      "width": 126,
+      "height": 104,
+      "anchor": "top_left",
+      "layer": "windows_doors",
+      "z": 2,
+      "placement": {
+        "x": 92,
+        "y": 236
+      },
+      "palette_ramps": [
+        "warm_wood",
+        "warm_interior_glow",
+        "plum_ink_outline",
+        "concrete_slate"
+      ],
+      "description": "2F residential sliding shoji window: glowing warm cream paper panes (#e0d09b / #ccb987) divided by fine 1px kumiko cedar grid inside a recessed timber frame, fronted on the lower half by vertical wooden privacy lattice mullions and a projected timber window sill."
+    },
+    {
+      "id": "window_2f_veranda_door",
+      "category": "windows_doors",
+      "asset_file": "modules/windows_doors/window_2f_veranda_door.png",
+      "width": 136,
+      "height": 112,
+      "anchor": "bottom_left",
+      "layer": "windows_doors",
+      "z": 2,
+      "placement": {
+        "x": 256,
+        "y": 250
+      },
+      "palette_ramps": [
+        "plum_ink_outline",
+        "concrete_slate",
+        "warm_wood",
+        "warm_interior_glow",
+        "fluorescent_glass"
+      ],
+      "description": "Recessed 2F veranda shadow alcove housing twin aluminum-and-wood sliding terrace doors: left leaf dark unlit twilight glass (#272a2c) with crisp 1px cyan reflection, right leaf slightly ajar showing soft warm interior amber light (#ccb987 / #e0d09b)."
+    },
+    {
+      "id": "awning_1f_sloped_eave",
+      "category": "awnings_roofs",
+      "asset_file": "modules/awnings_roofs/awning_1f_sloped_eave.png",
+      "width": 398,
+      "height": 38,
+      "anchor": "top_left",
+      "layer": "awnings_roofs",
+      "z": 3,
+      "placement": {
+        "x": 36,
+        "y": 366
+      },
+      "palette_ramps": [
+        "corrugated_green",
+        "concrete_slate",
+        "warm_wood",
+        "plum_ink_outline"
+      ],
+      "description": "Deep sloped Showa corrugated dark-green painted metal eave roof (hisashi) spanning 1F frontage with fine 2px corrugated rib shading (#252d30 / #324638 / #435c49 / #58735d), 45-degree beveled right end return, exposed dark timber rafter tails underneath, and crisp front gutter lip."
+    },
+    {
+      "id": "eave_2f_timber_hood",
+      "category": "awnings_roofs",
+      "asset_file": "modules/awnings_roofs/eave_2f_timber_hood.png",
+      "width": 164,
+      "height": 20,
+      "anchor": "top_left",
+      "layer": "awnings_roofs",
+      "z": 3,
+      "placement": {
+        "x": 60,
+        "y": 216
+      },
+      "palette_ramps": [
+        "corrugated_green",
+        "warm_wood",
+        "plum_ink_outline"
+      ],
+      "description": "Sloped corrugated dark-green sheet-metal rain hood sheltering both the 2F tobukuro shutter pocket and glowing shoji lattice window, trimmed with dark timber fascia and 45-deg side taper."
+    },
+    {
+      "id": "eave_2f_veranda_canopy",
+      "category": "awnings_roofs",
+      "asset_file": "modules/awnings_roofs/eave_2f_veranda_canopy.png",
+      "width": 160,
+      "height": 20,
+      "anchor": "top_left",
+      "layer": "awnings_roofs",
+      "z": 3,
+      "placement": {
+        "x": 244,
+        "y": 230
+      },
+      "palette_ramps": [
+        "corrugated_green",
+        "concrete_slate",
+        "plum_ink_outline"
+      ],
+      "description": "Projecting sloped corrugated metal rain visor over the 2F recessed wooden veranda with 2px ridge highlights and dark cast drip edge."
+    },
+    {
+      "id": "roof_2f_parapet_coping",
+      "category": "awnings_roofs",
+      "asset_file": "modules/awnings_roofs/roof_2f_parapet_coping.png",
+      "width": 376,
+      "height": 22,
+      "anchor": "bottom_left",
+      "layer": "awnings_roofs",
+      "z": 3,
+      "placement": {
+        "x": 52,
+        "y": 184
+      },
+      "palette_ramps": [
+        "concrete_slate",
+        "plum_ink_outline"
+      ],
+      "description": "Weathered concrete & galvanized sheet-metal flashing parapet coping capping the 2F wall (x=52..428), with 1px #a8aea5 top highlight, 45-degree beveled right corner depth, and dark underside shadow."
+    },
+    {
+      "id": "eave_3f_shed_roof",
+      "category": "awnings_roofs",
+      "asset_file": "modules/awnings_roofs/eave_3f_shed_roof.png",
+      "width": 182,
+      "height": 20,
+      "anchor": "top_left",
+      "layer": "awnings_roofs",
+      "z": 3,
+      "placement": {
+        "x": 58,
+        "y": 72
+      },
+      "palette_ramps": [
+        "corrugated_green",
+        "concrete_slate",
+        "plum_ink_outline"
+      ],
+      "description": "Mono-pitch sloped corrugated tin roof overhang capping the asymmetric left rooftop storage shed with crisp 2px rib shading and right 45-deg bevel."
+    },
+    {
+      "id": "railing_2f_veranda_wood",
+      "category": "railings_balconies",
+      "asset_file": "modules/railings_balconies/railing_2f_veranda_wood.png",
+      "width": 152,
+      "height": 64,
+      "anchor": "top_left",
+      "layer": "railings_balconies",
+      "z": 4,
+      "placement": {
+        "x": 248,
+        "y": 302
+      },
+      "palette_ramps": [
+        "warm_wood",
+        "plum_ink_outline",
+        "concrete_slate"
+      ],
+      "description": "2F veranda balustrade (60px waist-high above deck): dark plum-ink iron frame & top handrail with cedar vertical balusters on crisp 8px pitch, beveled timber floor sill, and small side angle brackets."
+    },
+    {
+      "id": "railing_3f_roof_guard",
+      "category": "railings_balconies",
+      "asset_file": "modules/railings_balconies/railing_3f_roof_guard.png",
+      "width": 184,
+      "height": 38,
+      "anchor": "bottom_left",
+      "layer": "railings_balconies",
+      "z": 4,
+      "placement": {
+        "x": 234,
+        "y": 150
+      },
+      "palette_ramps": [
+        "plum_ink_outline",
+        "concrete_slate"
+      ],
+      "description": "Rooftop steel tubular safety handrail spanning the right open roof deck in front of the water tank (2px posts, twin horizontal rails, subtle #777081 top-edge highlight)."
+    },
+    {
+      "id": "stair_3f_roof_ladder",
+      "category": "railings_balconies",
+      "asset_file": "modules/railings_balconies/stair_3f_roof_ladder.png",
+      "width": 28,
+      "height": 124,
+      "anchor": "top_left",
+      "layer": "railings_balconies",
+      "z": 4,
+      "placement": {
+        "x": 34,
+        "y": 82
+      },
+      "palette_ramps": [
+        "plum_ink_outline",
+        "concrete_slate"
+      ],
+      "description": "External galvanized steel wall-mounted rooftop maintenance ladder (matching Omoide Yokocho reference!) with twin side rails, 1px horizontal rungs every 10px, top curved safety grab hoops, and wall standoff brackets."
+    },
+    {
+      "id": "prop_tobukuro_shutter_box",
+      "category": "props",
+      "asset_file": "modules/props/prop_tobukuro_shutter_box.png",
+      "width": 26,
+      "height": 104,
+      "anchor": "top_left",
+      "layer": "props_wall_roof",
+      "z": 5,
+      "placement": {
+        "x": 66,
+        "y": 236
+      },
+      "palette_ramps": [
+        "warm_wood",
+        "plum_ink_outline"
+      ],
+      "description": "Authentic Showa wooden storm-shutter storage box (tobukuro) mounted flush to the left of the 2F shoji window: horizontal overlapping cedar clapboards (#5c3b36 / #7d4f4a / #955c4b) with dark corner iron straps."
+    },
+    {
+      "id": "prop_noren_curtain",
+      "category": "props",
+      "asset_file": "modules/props/prop_noren_curtain.png",
+      "width": 124,
+      "height": 46,
+      "anchor": "top_left",
+      "layer": "props_wall_roof",
+      "z": 5,
+      "placement": {
+        "x": 276,
+        "y": 406
+      },
+      "palette_ramps": [
+        "brick_terracotta",
+        "steel_blue_teal",
+        "warm_interior_glow",
+        "warm_wood",
+        "plum_ink_outline"
+      ],
+      "description": "4-panel split cloth noren hanging from a bamboo rod (#a8876d) across the upper 1F sliding doorway (leaves 116px walkable height below!): deep brick-terracotta (#9c3738 / #74313b) and indigo-steel accent trim (#355271) with crisp cream pixel emblem/kanji motifs (#d5d2b8) and soft vertical fold shading."
+    },
+    {
+      "id": "prop_chochin_red",
+      "category": "props",
+      "asset_file": "modules/props/prop_chochin_red.png",
+      "width": 28,
+      "height": 48,
+      "anchor": "top_left",
+      "layer": "props_wall_roof",
+      "z": 5,
+      "placement": {
+        "x": 54,
+        "y": 412
+      },
+      "palette_ramps": [
+        "brick_terracotta",
+        "warm_interior_glow",
+        "plum_ink_outline"
+      ],
+      "description": "Glowing red-terracotta paper akachochin lantern hung from a short iron eave hook: rounded ovoid silhouette, crisp 1px horizontal bamboo rib lines, dark plum top/bottom caps, warm amber inner glow core (#d59f75 / #e0d09b), and tiny crisp vertical kanji strokes."
+    },
+    {
+      "id": "prop_chochin_cream",
+      "category": "props",
+      "asset_file": "modules/props/prop_chochin_cream.png",
+      "width": 24,
+      "height": 48,
+      "anchor": "top_left",
+      "layer": "props_wall_roof",
+      "z": 5,
+      "placement": {
+        "x": 402,
+        "y": 412
+      },
+      "palette_ramps": [
+        "warm_interior_glow",
+        "brick_terracotta",
+        "plum_ink_outline"
+      ],
+      "description": "Glowing warm cream paper chochin lantern (#e0d09b / #d5d2b8 / #ccb987) hung at the right entrance corner with crisp horizontal rib lines, dark plum caps, and stylized dark kanji calligraphy."
+    },
+    {
+      "id": "prop_ac_unit_ramen_2f",
+      "category": "props",
+      "asset_file": "modules/props/prop_ac_unit_ramen_2f.png",
+      "width": 56,
+      "height": 48,
+      "anchor": "top_left",
+      "layer": "props_wall_roof",
+      "z": 5,
+      "placement": {
+        "x": 8,
+        "y": 296
+      },
+      "palette_ramps": [
+        "concrete_slate",
+        "plum_ink_outline",
+        "steel_blue_teal"
+      ],
+      "description": "Wall-mounted 2F AC outdoor condenser hung on steel L-brackets off the left facade wall: sage-gray casing (#88948a / #a8aea5), detailed circular fan grille with curved pixel blades, right service cover, and taped insulated refrigerant pipe curving right into the 2F wall."
+    },
+    {
+      "id": "prop_gas_meter_piping",
+      "category": "props",
+      "asset_file": "modules/props/prop_gas_meter_piping.png",
+      "width": 38,
+      "height": 52,
+      "anchor": "top_left",
+      "layer": "props_wall_roof",
+      "z": 5,
+      "placement": {
+        "x": 24,
+        "y": 236
+      },
+      "palette_ramps": [
+        "concrete_slate",
+        "warm_interior_glow",
+        "plum_ink_outline"
+      ],
+      "description": "Japanese exterior utility gas meter box (#79746e / #88948a with small dial window) and dual vertical steel/ochre-yellow gas pipes (#ccb987 / #5f6868) clamped neatly along the left 2F wall."
+    },
+    {
+      "id": "prop_veranda_bonsai_pole",
+      "category": "props",
+      "asset_file": "modules/props/prop_veranda_bonsai_pole.png",
+      "width": 132,
+      "height": 56,
+      "anchor": "top_left",
+      "layer": "props_wall_roof",
+      "z": 5,
+      "placement": {
+        "x": 258,
+        "y": 252
+      },
+      "palette_ramps": [
+        "concrete_slate",
+        "warm_interior_glow",
+        "steel_blue_teal",
+        "foliage_accent",
+        "warm_wood",
+        "plum_ink_outline"
+      ],
+      "description": "Lived-in 2F veranda details: slender overhead galvanized laundry pole (monohoshizao) with a neatly folded dusk-blue/cream tenugui cloth hanging on the left, plus a miniature glazed pot & sculpted pine bonsai sitting on the right veranda ledge."
+    },
+    {
+      "id": "prop_grease_exhaust_duct",
+      "category": "props",
+      "asset_file": "modules/props/prop_grease_exhaust_duct.png",
+      "width": 44,
+      "height": 410,
+      "anchor": "top_left",
+      "layer": "props_wall_roof",
+      "z": 5,
+      "placement": {
+        "x": 430,
+        "y": 132
+      },
+      "palette_ramps": [
+        "concrete_slate",
+        "plum_ink_outline"
+      ],
+      "description": "Iconic oversized galvanized sheet-metal ramen kitchen exhaust grease-duct rising continuously from the 1F kitchen outlet up past 2F to a louvered 45-deg discharge cowl above the roofline: crisp cylindrical/box shading (#5f6868 / #88948a / #a8aea5 left highlight), bolted horizontal flange rings every ~44px, and dark iron wall straps."
+    },
+    {
+      "id": "prop_roof_water_tank",
+      "category": "props",
+      "asset_file": "modules/props/prop_roof_water_tank.png",
+      "width": 104,
+      "height": 108,
+      "anchor": "bottom_left",
+      "layer": "props_wall_roof",
+      "z": 5,
+      "placement": {
+        "x": 304,
+        "y": 80
+      },
+      "palette_ramps": [
+        "concrete_slate",
+        "steel_blue_teal",
+        "plum_ink_outline"
+      ],
+      "description": "Classic Showa elevated rooftop FRP/steel water tank (kōchi suiso) mounted on cross-braced dark steel legs (y=140..188): ribbed pale sage-slate tank panels (#88948a / #a8aea5 / #5f6868) with domed top hatch, thin side inspection ladder, and twin vertical supply/overflow pipes."
+    },
+    {
+      "id": "prop_roof_sign_ramen",
+      "category": "props",
+      "asset_file": "modules/props/prop_roof_sign_ramen.png",
+      "width": 156,
+      "height": 62,
+      "anchor": "bottom_left",
+      "layer": "props_wall_roof",
+      "z": 5,
+      "placement": {
+        "x": 116,
+        "y": 22
+      },
+      "palette_ramps": [
+        "brick_terracotta",
+        "warm_interior_glow",
+        "concrete_slate",
+        "plum_ink_outline"
+      ],
+      "description": "Retro tin-framed rooftop signboard mounted on braced dark iron struts above the 3F shed roof: weathered red-terracotta & glowing cream enamel board reading crisp 1px-stroke pixel 'RAMEN' + bold '酒' crest emblem on right, topped by two miniature gooseneck spotlight lamps."
+    },
+    {
+      "id": "prop_beer_crates_umbrella",
+      "category": "props",
+      "asset_file": "modules/props/prop_beer_crates_umbrella.png",
+      "width": 68,
+      "height": 72,
+      "anchor": "bottom_left",
+      "layer": "props_foreground",
+      "z": 6,
+      "placement": {
+        "x": 12,
+        "y": 496
+      },
+      "palette_ramps": [
+        "steel_blue_teal",
+        "brick_terracotta",
+        "warm_wood",
+        "concrete_slate",
+        "plum_ink_outline"
+      ],
+      "description": "Authentic Tokyo eatery sidewalk cluster standing on ground_y=568: 3 stacked slotted plastic beer bottle crates (muted steel-blue #355271/#3e6979 and brick-red #9c3738) with amber glass bottle necks peeking out, beside a slim dark metal umbrella stand holding two folded umbrellas."
+    },
+    {
+      "id": "prop_andon_floor_sign",
+      "category": "props",
+      "asset_file": "modules/props/prop_andon_floor_sign.png",
+      "width": 42,
+      "height": 64,
+      "anchor": "bottom_left",
+      "layer": "props_foreground",
+      "z": 6,
+      "placement": {
+        "x": 442,
+        "y": 504
+      },
+      "palette_ramps": [
+        "warm_wood",
+        "warm_interior_glow",
+        "brick_terracotta",
+        "plum_ink_outline"
+      ],
+      "description": "Freestanding Japanese timber-framed glowing paper floor lightbox (andon) resting on sidewalk ground_y=568 at the right corner: dark mahogany legs & lattice frame around a warm cream backlit panel (#e0d09b / #d5d2b8) with crisp dark vertical pixel strokes and red stamp seal."
+    }
+  ]
+}

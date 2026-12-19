@@ -1,0 +1,292 @@
+{
+  "meta": {
+    "source_refs": [
+      "aidocs1.png",
+      "aidocs3.png",
+      "aidocs2.png"
+    ],
+    "mood": "Tokyo Showa-Heisei twilight / dusk \u2014 cool slate & plum-charcoal exteriors contrasting warm cream-amber lit interiors",
+    "rules": [
+      "NEVER use pure #000000 black; anchor all structural outlines & deep recesses in #292234 (plum_ink_0).",
+      "Flat-shaded pixel art: 2\u20133 tones per surface, crisp 1px edge highlights, ZERO gradients, ZERO anti-aliasing, ZERO noisy dithering.",
+      "Chroma key background in reference sheets is #28ff00 (excluded from palette); export modular assets with transparent alpha (RGBA)."
+    ]
+  },
+  "ramps": {
+    "plum_ink_outline": {
+      "usage": "Primary outlines, window recesses, railings, character silhouette",
+      "colors": [
+        {
+          "name": "plum_ink_0",
+          "hex": "#292234",
+          "role": "Master outline, character silhouette, deepest shadow"
+        },
+        {
+          "name": "plum_ink_1",
+          "hex": "#2f2b3a",
+          "role": "Iron railings, window mullions, steel brackets"
+        },
+        {
+          "name": "plum_ink_2",
+          "hex": "#373541",
+          "role": "Deep shadow concrete, dark recess wall"
+        },
+        {
+          "name": "plum_ink_3",
+          "hex": "#453943",
+          "role": "Shaded plum masonry, 1F plinth"
+        },
+        {
+          "name": "plum_ink_4",
+          "hex": "#4f464b",
+          "role": "Signature warm plum-gray 1F structural wall/pillar"
+        },
+        {
+          "name": "plum_ink_5",
+          "hex": "#61585d",
+          "role": "Lit warm plum masonry, weathered trim"
+        },
+        {
+          "name": "plum_ink_6",
+          "hex": "#777081",
+          "role": "Cool mauve-gray metal trim, hopper frame highlight"
+        }
+      ]
+    },
+    "concrete_slate": {
+      "usage": "2F/3F concrete panels, balcony slabs, AC housing, gutters, steel door",
+      "colors": [
+        {
+          "name": "slate_0",
+          "hex": "#272a2c",
+          "role": "Unlit dark window glass"
+        },
+        {
+          "name": "slate_1",
+          "hex": "#3a3c42",
+          "role": "Concrete panel seam, slab underside shadow"
+        },
+        {
+          "name": "slate_2",
+          "hex": "#44464c",
+          "role": "Dark concrete ledge, balcony front lip"
+        },
+        {
+          "name": "slate_3",
+          "hex": "#4a4f52",
+          "role": "Signature 2F/3F concrete facade base"
+        },
+        {
+          "name": "slate_4",
+          "hex": "#5f6868",
+          "role": "Lit concrete column, downspout pipe, gutter"
+        },
+        {
+          "name": "slate_5",
+          "hex": "#79746e",
+          "role": "Warm stone-gray steel door leaf, concrete sill"
+        },
+        {
+          "name": "slate_6",
+          "hex": "#88948a",
+          "role": "Pale sage-gray AC unit housing, light fascia metal"
+        },
+        {
+          "name": "slate_7",
+          "hex": "#a8aea5",
+          "role": "Bright concrete/metal 1px top-edge highlight"
+        }
+      ]
+    },
+    "warm_interior_glow": {
+      "usage": "Glowing 1F kissaten interior, 2F shoji, 3F studio blinds, cream trim",
+      "colors": [
+        {
+          "name": "glow_0",
+          "hex": "#c4c4b0",
+          "role": "Off-white painted trim, signboard face, vending body"
+        },
+        {
+          "name": "glow_1",
+          "hex": "#ccb987",
+          "role": "Muted warm cream interior shadow & furniture silhouettes"
+        },
+        {
+          "name": "glow_2",
+          "hex": "#e0d09b",
+          "role": "Signature warm lit window glow (caf\u00e9 / shoji / studio)"
+        },
+        {
+          "name": "glow_3",
+          "hex": "#d5d2b8",
+          "role": "Bright warm ivory lamp glow & menu paper"
+        },
+        {
+          "name": "glow_4",
+          "hex": "#d59f75",
+          "role": "Warm honey-amber caf\u00e9 pendant light & interior wood glow"
+        }
+      ]
+    },
+    "brick_terracotta": {
+      "usage": "1F brick wainscot & piers, striped awning red bands, vintage signage",
+      "colors": [
+        {
+          "name": "brick_0",
+          "hex": "#4a2f38",
+          "role": "Deep burgundy mortar/shadow brick"
+        },
+        {
+          "name": "brick_1",
+          "hex": "#5a3d4c",
+          "role": "Dusty plum door jamb, weathered dark red"
+        },
+        {
+          "name": "brick_2",
+          "hex": "#74313b",
+          "role": "Shaded brick face, awning crease shadow"
+        },
+        {
+          "name": "brick_3",
+          "hex": "#9c3738",
+          "role": "Signature desaturated brick-red / awning stripe"
+        },
+        {
+          "name": "brick_4",
+          "hex": "#ad696b",
+          "role": "Sun-faded terracotta brick highlight"
+        }
+      ]
+    },
+    "steel_blue_teal": {
+      "usage": "Striped canvas awning teal-blue stripes, fascia bands, signboard trim",
+      "colors": [
+        {
+          "name": "steel_0",
+          "hex": "#355271",
+          "role": "Deep steel-blue awning shadow / fascia band"
+        },
+        {
+          "name": "steel_1",
+          "hex": "#3e6979",
+          "role": "Signature muted slate-teal caf\u00e9 awning stripe"
+        },
+        {
+          "name": "steel_2",
+          "hex": "#45918b",
+          "role": "Vintage teal highlight / neon sign accent"
+        },
+        {
+          "name": "steel_3",
+          "hex": "#80929b",
+          "role": "Cool sky-steel reflective glass / shaded metal"
+        }
+      ]
+    },
+    "corrugated_green": {
+      "usage": "2F corrugated metal window eaves, rooftop trim, louver accents",
+      "colors": [
+        {
+          "name": "cgreen_0",
+          "hex": "#252d30",
+          "role": "Deep corrugated trough shadow"
+        },
+        {
+          "name": "cgreen_1",
+          "hex": "#324638",
+          "role": "Signature dark Showa corrugated metal green"
+        },
+        {
+          "name": "cgreen_2",
+          "hex": "#435c49",
+          "role": "Corrugated ridge lit face"
+        },
+        {
+          "name": "cgreen_3",
+          "hex": "#58735d",
+          "role": "Corrugated front drip-edge highlight"
+        }
+      ]
+    },
+    "warm_wood": {
+      "usage": "1F kissaten wood mullions, cafe door, counter, 2F shoji, chalkboard",
+      "colors": [
+        {
+          "name": "wood_0",
+          "hex": "#3b2c38",
+          "role": "Dark espresso timber shadow"
+        },
+        {
+          "name": "wood_1",
+          "hex": "#5c3b36",
+          "role": "Deep walnut wood recess"
+        },
+        {
+          "name": "wood_2",
+          "hex": "#7d4f4a",
+          "role": "Warm dark mahogany storefront mullions & door"
+        },
+        {
+          "name": "wood_3",
+          "hex": "#955c4b",
+          "role": "Warm cedar wood paneling, shoji frame"
+        },
+        {
+          "name": "wood_4",
+          "hex": "#a8876d",
+          "role": "Lit oak wood grain & window sill"
+        },
+        {
+          "name": "wood_5",
+          "hex": "#c09d6f",
+          "role": "Honey wood highlight, caf\u00e9 bar edge, chalkboard frame"
+        }
+      ]
+    },
+    "fluorescent_glass": {
+      "usage": "2F fluorescent bar light, storefront glass glint, vending glow",
+      "colors": [
+        {
+          "name": "fluor_0",
+          "hex": "#435a5f",
+          "role": "Shaded blue-green glass tint"
+        },
+        {
+          "name": "fluor_1",
+          "hex": "#67aaa5",
+          "role": "Cool cyan bottle/glass reflection"
+        },
+        {
+          "name": "fluor_2",
+          "hex": "#8abfbb",
+          "role": "Diagonal glass glint & vending light"
+        },
+        {
+          "name": "fluor_3",
+          "hex": "#afc8b9",
+          "role": "Signature pale mint-cyan fluorescent tube glow"
+        }
+      ]
+    },
+    "foliage_accent": {
+      "usage": "Sidewalk potted cafe plants & balcony greenery (muted dusk harmony)",
+      "colors": [
+        {
+          "name": "leaf_0",
+          "hex": "#2d4a36",
+          "role": "Deep foliage shadow"
+        },
+        {
+          "name": "leaf_1",
+          "hex": "#4a6e48",
+          "role": "Mid dusty olive leaf"
+        },
+        {
+          "name": "leaf_2",
+          "hex": "#6f915e",
+          "role": "Lit leaf tip highlight"
+        }
+      ]
+    }
+  }
+}
